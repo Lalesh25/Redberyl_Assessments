@@ -1,0 +1,31 @@
+records = [
+    {
+        "doc_id": "B","version":2,"active":True,"title":"Beta 2"
+    },
+    {
+        "doc_id": "A","version":3,"active":False,"title":"Archived"
+    },
+     {
+        "doc_id": "B","version":1,"active":True,"title":"Beta"
+    },
+        {
+        "doc_id": "A","version":2,"active":True,"title":"Alpha"
+    },
+           {
+        "doc_id": "C","version":1,"active":True,"title":"Gamma"
+    },
+    
+]
+
+Solution :--->
+
+exp = []
+for i in records:
+    exp.append((i.get("doc_id"), i.get("version"), i.get("title")))
+
+
+print(exp)
+
+
+# COMPLEXITY --> O(N) is the time complexity of the code as it uses single looping statement.
+	         O(N) is the space complexity of the code as it depends on N numbers of records inserted in the list.

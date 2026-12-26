@@ -1,0 +1,19 @@
+    Upload Documents
+         |
+    Text Preporcessing
+         |
+    Tokenization and token ids
+         |
+    Generate Embeddings
+         |
+    Store in VectorDB
+         |
+	 |
+         --------------------------------------------------------------------------------
+                                                                                        |
+                                                                                        |
+                                                                                        |
+
+User's Prompt  --> Text preprocessing --> Tokenization --> Embeddings --> Similarity matching between embeddings  --> Fetching Relevant information ---> 
+
+----> Using LLM To structure the output  ---> Displaying information to the user ---> Storing information in Database  ---> Generating Embeddings for the same ---> storing it into VectorDB
